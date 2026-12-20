@@ -162,8 +162,6 @@ Let **V** = number of locations, **E** = number of roads, **n** = number of item
 * Deleting a location also deletes all its roads.
 * If the city is not connected, the program says so (Kruskal gives a spanning forest, Prim says how many locations it reached).
 
-## GitHub
 
-Repository: **CityLink**
 
-Link: [Paste your GitHub repository link here]
+Link: https://github.com/alishbanooran090-source/citylink
