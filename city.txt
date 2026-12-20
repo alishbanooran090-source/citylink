@@ -1,0 +1,43 @@
+16 26
+Nur_Khan_Hospital H
+Airport_Road N
+Fazaia_College N
+Chaklala_Station N
+Saddar_Market N
+Islamabad_Highway N
+Committee_Chowk N
+Murree_Road N
+Liaquat_Bagh N
+City_Mall N
+Military_Hospital H
+Faizabad_Bridge N
+Bahria_Town N
+Rawal_Dam N
+Satellite_Clinic H
+Railway_Station N
+Nur_Khan_Hospital Airport_Road 2.4
+Nur_Khan_Hospital Fazaia_College 1.8
+Airport_Road Chaklala_Station 3.1
+Airport_Road Fazaia_College 2.0
+Fazaia_College Saddar_Market 4.5
+Chaklala_Station Saddar_Market 2.7
+Chaklala_Station Islamabad_Highway 5.2
+Saddar_Market Committee_Chowk 1.9
+Saddar_Market Murree_Road 2.2
+Committee_Chowk Liaquat_Bagh 1.4
+Committee_Chowk City_Mall 2.6
+Murree_Road City_Mall 1.7
+Murree_Road Military_Hospital 3.3
+Liaquat_Bagh Railway_Station 2.0
+City_Mall Faizabad_Bridge 3.8
+Military_Hospital Faizabad_Bridge 2.5
+Faizabad_Bridge Islamabad_Highway 4.1
+Islamabad_Highway Bahria_Town 6.0
+Bahria_Town Rawal_Dam 3.5
+Rawal_Dam Satellite_Clinic 4.2
+Satellite_Clinic Faizabad_Bridge 5.0
+Satellite_Clinic Murree_Road 3.9
+Railway_Station Military_Hospital 4.4
+Railway_Station Satellite_Clinic 3.0
+Bahria_Town Faizabad_Bridge 5.5
+Rawal_Dam Islamabad_Highway 7.2
